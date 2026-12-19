@@ -2,7 +2,7 @@
 
 <img src="assets/images/banner.svg" alt="Oussama Zligui — IT Infrastructure | Networking | Cybersecurity" width="100%"/>
 
-<img src="assets/images/profile-placeholder.svg" alt="Oussama Zligui" width="150" height="150"/>
+<img src="assets/images/profile.png" alt="Oussama Zligui" width="150" height="150"/>
 
 <h1>Oussama Zligui</h1>
 
