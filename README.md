@@ -8,19 +8,21 @@
 
 <p><strong>IT Infrastructure &nbsp;|&nbsp; Networking &nbsp;|&nbsp; Cybersecurity</strong></p>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Oussama_Zligui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://ma.linkedin.com/in/ousama-zligui-5a2605286)
-[![Email](https://img.shields.io/badge/Email-zliguioussama@gmail.com-1E5FBA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zliguioussama@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-zligui-142D5E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zligui)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Oussama_Zligui-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://ma.linkedin.com/in/ousama-zligui-5a2605286) [![Email](https://img.shields.io/badge/Email-zliguioussama@gmail.com-1E5FBA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zliguioussama@gmail.com) [![GitHub](https://img.shields.io/badge/GitHub-zligui-142D5E?style=for-the-badge&logo=github&logoColor=white)](https://github.com/zligui)
 
 </div>
 
+<img src="assets/images/divider.svg" width="100%" alt=""/>
+
 ## <img src="assets/icons/about.svg" width="26" height="26" alt=""/> About Me
 
-<img src="assets/icons/cybersecurity.svg" width="20" height="20" alt=""/> Ingénierie Informatique & Réseaux — option Cybersécurité & Infrastructures Réseaux.
+<img src="assets/icons/cybersecurity.svg" width="20" height="20" alt=""/> Engineering student in Computer Science & Networks — **Cybersecurity & Network Infrastructures** track. Focused on network infrastructure, systems administration, and security operations.
 
 - **Current Role:** Student – Engineering in Computer Science & Networks
 - **Location:** Marrakech, Morocco
 - **Languages:** English, French
+
+<img src="assets/images/divider.svg" width="100%" alt=""/>
 
 ## <img src="assets/icons/education.svg" width="26" height="26" alt=""/> Education
 
@@ -34,33 +36,37 @@ OFPPT – ISTA NTIC Marrakech · 2026
 **Cycle Ingénierie Informatique et Réseaux**  
 EMSI · Cybersécurité · Since 2026 · Ongoing
 
+<img src="assets/images/divider.svg" width="100%" alt=""/>
+
 ## <img src="assets/icons/skills.svg" width="26" height="26" alt=""/> Technical Skills
 
 *Self-assessed proficiency levels*
 
-**Networking & Infrastructure** · *Advanced*
+**Networking & Infrastructure** ![Advanced](https://img.shields.io/badge/Advanced-1E5FBA?style=flat-square)
 
 <kbd>VLAN</kbd> <kbd>Trunking</kbd> <kbd>Inter-VLAN Routing</kbd> <kbd>STP</kbd> <kbd>OSPF</kbd> <kbd>BGP</kbd> <kbd>Routing &amp; Switching</kbd>
 
-**System Administration** · *Advanced*
+**System Administration** ![Advanced](https://img.shields.io/badge/Advanced-1E5FBA?style=flat-square)
 
 <kbd>Linux</kbd> <kbd>Windows Server</kbd> <kbd>Active Directory</kbd> <kbd>DNS</kbd> <kbd>DHCP</kbd> <kbd>GPO</kbd>
 
-**Cybersecurity** · *Advanced*
+**Cybersecurity** ![Advanced](https://img.shields.io/badge/Advanced-1E5FBA?style=flat-square)
 
 <kbd>pfSense</kbd> <kbd>Wazuh</kbd> <kbd>Suricata</kbd> <kbd>MISP</kbd> <kbd>Wireshark</kbd> <kbd>SIEM</kbd> <kbd>Firewall</kbd>
 
-**Programming & Development** · *Intermediate*
+**Programming & Development** ![Intermediate](https://img.shields.io/badge/Intermediate-4A9EFF?style=flat-square)
 
 <kbd>Python</kbd> <kbd>C++</kbd> <kbd>JavaScript</kbd> <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>Bash</kbd> <kbd>PHP</kbd> <kbd>SQL</kbd>
 
-**Virtualization & Tools** · *Advanced*
+**Virtualization & Tools** ![Advanced](https://img.shields.io/badge/Advanced-1E5FBA?style=flat-square)
 
 <kbd>VMware Workstation</kbd> <kbd>VirtualBox</kbd> <kbd>Proxmox</kbd> <kbd>EVE-NG</kbd> <kbd>GNS3</kbd> <kbd>Docker</kbd>
 
 **Other Skills**
 
 <kbd>Git</kbd> <kbd>GitHub</kbd> <kbd>Microsoft Office</kbd>
+
+<img src="assets/images/divider.svg" width="100%" alt=""/>
 
 ## <img src="assets/icons/projects.svg" width="26" height="26" alt=""/> Learning & Practice Projects
 
@@ -72,7 +78,7 @@ Unix coursework exercise: Bash script that counts regular files in the current d
 
 <kbd>Learning Exercise</kbd> <kbd>Completed</kbd> <kbd>Shell</kbd> · <kbd>Bash</kbd> <kbd>Makefile</kbd>
 
-[View Repository →](https://github.com/zligui/-guessing-game)
+[![View Repository](https://img.shields.io/badge/View_Repository-1E5FBA?style=flat-square&logo=github&logoColor=white)](https://github.com/zligui/-guessing-game)
 
 ### [Zhunique - Luxury Pools & Villas Website](https://github.com/zligui/Zhunique)
 
@@ -80,7 +86,9 @@ Completed client project: responsive marketing website for a luxury pool/villa c
 
 <kbd>Web Development</kbd> <kbd>Completed</kbd> <kbd>CSS</kbd> · <kbd>HTML</kbd> <kbd>CSS</kbd> <kbd>JavaScript</kbd> <kbd>Font Awesome</kbd>
 
-[View Repository →](https://github.com/zligui/Zhunique)
+[![View Repository](https://img.shields.io/badge/View_Repository-1E5FBA?style=flat-square&logo=github&logoColor=white)](https://github.com/zligui/Zhunique)
+
+<img src="assets/images/divider.svg" width="100%" alt=""/>
 
 ## <img src="assets/icons/experience.svg" width="26" height="26" alt=""/> Professional Experience
 
@@ -88,14 +96,16 @@ Completed client project: responsive marketing website for a luxury pool/villa c
 
 *April 2026*
 
-**Supervision et Sécurisation d'un Réseau d'Entreprise**
+**Supervision & Security of an Enterprise Network**
 
-- Conception et déploiement d'une infrastructure réseau virtualisée sous VMware.
-- Configuration de pfSense (Firewall, NAT, DNS, DHCP et VPN IPsec).
-- Segmentation du réseau et mise en œuvre des règles de contrôle d'accès.
-- Déploiement et administration de la plateforme Wazuh (SIEM).
-- Déploiement d'agents Windows et Linux pour la supervision centralisée.
-- Centralisation et analyse des logs systèmes et des événements de sécurité.
+- Designed and deployed a virtualized network infrastructure on VMware.
+- Configured pfSense (Firewall, NAT, DNS, DHCP, and IPsec VPN).
+- Segmented the network and implemented access control rules.
+- Deployed and administered the Wazuh SIEM platform.
+- Deployed Windows and Linux agents for centralized monitoring.
+- Centralized and analyzed system logs and security events.
+
+<img src="assets/images/divider.svg" width="100%" alt=""/>
 
 ## <img src="assets/icons/labs.svg" width="26" height="26" alt=""/> Technical Experience & Labs
 
@@ -133,6 +143,8 @@ Infrastructure monitoring stack with Prometheus/Grafana, network device SNMP pol
 
 <kbd>Prometheus</kbd> <kbd>Grafana</kbd> <kbd>SNMP</kbd> <kbd>Docker</kbd> <kbd>Proxmox</kbd> <kbd>Bash</kbd> <kbd>Python</kbd>
 
+<img src="assets/images/divider.svg" width="100%" alt=""/>
+
 ## <img src="assets/icons/certifications.svg" width="26" height="26" alt=""/> Certifications
 
 ### Cisco Networking Academy
@@ -148,6 +160,8 @@ Infrastructure monitoring stack with Prometheus/Grafana, network device SNMP pol
 
 Coursera • Cisco Networking Academy • TryHackMe
 
+<img src="assets/images/divider.svg" width="100%" alt=""/>
+
 ## <img src="assets/icons/stats.svg" width="26" height="26" alt=""/> GitHub Statistics
 
 <div align="center">
@@ -159,14 +173,15 @@ Coursera • Cisco Networking Academy • TryHackMe
 
 </div>
 
+<img src="assets/images/divider.svg" width="100%" alt=""/>
+
 ## <img src="assets/icons/contact.svg" width="26" height="26" alt=""/> Contact
 
 <div align="center">
 
 Open to opportunities in **Network Engineering**, **SOC**, and **Infrastructure Security**
 
-[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://ma.linkedin.com/in/ousama-zligui-5a2605286)
-[![Send Email](https://img.shields.io/badge/Send_Email-1E5FBA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zliguioussama@gmail.com)
+[![Connect on LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://ma.linkedin.com/in/ousama-zligui-5a2605286) [![Send Email](https://img.shields.io/badge/Send_Email-1E5FBA?style=for-the-badge&logo=gmail&logoColor=white)](mailto:zliguioussama@gmail.com)
 
 </div>
 
