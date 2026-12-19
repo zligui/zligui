@@ -1,76 +1,186 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360">
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="Oussama Zligui - IT Infrastructure, Networking, Cybersecurity">
   <defs>
-    <linearGradient id="bgGradient" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" style="stop-color:#0B1D3A;stop-opacity:1" />
-      <stop offset="50%" style="stop-color:#142D5E;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#1E5FBA;stop-opacity:1" />
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061329"/>
+      <stop offset="0.5" stop-color="#0D2650"/>
+      <stop offset="1" stop-color="#1A4A9E"/>
     </linearGradient>
-    <linearGradient id="accentGradient" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" style="stop-color:#1E5FBA;stop-opacity:1" />
-      <stop offset="100%" style="stop-color:#4A9EFF;stop-opacity:1" />
+    <radialGradient id="glowAll" cx="0.82" cy="0.45" r="0.6">
+      <stop offset="0" stop-color="#4A9EFF" stop-opacity="0.45"/>
+      <stop offset="0.55" stop-color="#1E5FBA" stop-opacity="0.16"/>
+      <stop offset="1" stop-color="#1E5FBA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowHub" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#4A9EFF" stop-opacity="0.42"/>
+      <stop offset="0.6" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fadeLeft" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#061329" stop-opacity="0.92"/>
+      <stop offset="0.42" stop-color="#061329" stop-opacity="0.55"/>
+      <stop offset="0.62" stop-color="#061329" stop-opacity="0"/>
     </linearGradient>
-    <radialGradient id="glow1" cx="15%" cy="25%" r="45%">
-      <stop offset="0%" style="stop-color:#4A9EFF;stop-opacity:0.12" />
-      <stop offset="100%" style="stop-color:#4A9EFF;stop-opacity:0" />
-    </radialGradient>
-    <radialGradient id="glow2" cx="85%" cy="75%" r="40%">
-      <stop offset="0%" style="stop-color:#1E5FBA;stop-opacity:0.15" />
-      <stop offset="100%" style="stop-color:#1E5FBA;stop-opacity:0" />
-    </radialGradient>
-    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
-      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#4A9EFF" stroke-width="0.25" opacity="0.08"/>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A9EFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="nameAccent" x1="360" y1="0" x2="660" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#5AAEFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <linearGradient id="ruleFade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A9EFF" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#4A9EFF" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="shieldFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C6FD6" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#07152B" stop-opacity="0.35"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="1280" y1="0" x2="900" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#7CC0FF" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#7CC0FF" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="gridSm" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#4A9EFF" stroke-opacity="0.06" stroke-width="1"/>
     </pattern>
+    <pattern id="gridLg" width="128" height="128" patternUnits="userSpaceOnUse">
+      <path d="M128 0H0V128" fill="none" stroke="#4A9EFF" stroke-opacity="0.10" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="5" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="nodeGlow" x="-200%" y="-200%" width="500%" height="500%">
+      <feGaussianBlur stdDeviation="3.2" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
   </defs>
 
-  <!-- Background -->
-  <rect width="1280" height="360" fill="url(#bgGradient)"/>
-  <rect width="1280" height="360" fill="url(#grid)"/>
+  <!-- background -->
+  <rect width="1280" height="360" fill="url(#bg)"/>
+  <rect width="1280" height="360" fill="url(#glowAll)"/>
+  <rect width="1280" height="360" fill="url(#gridLg)"/>
+  <rect width="1280" height="360" fill="url(#gridSm)"/>
+  <path d="M1280 0 L930 0 L1280 350 Z" fill="url(#beam)"/>
+  <rect width="1280" height="360" fill="url(#fadeLeft)"/>
 
-  <!-- Subtle glow effects -->
-  <ellipse cx="192" cy="90" rx="450" ry="220" fill="url(#glow1)"/>
-  <ellipse cx="1088" cy="270" rx="400" ry="200" fill="url(#glow2)"/>
+  <!-- right-side artwork -->
+  <g>
+    <circle cx="1025" cy="180" r="195" fill="url(#glowHub)"/>
 
-  <!-- Left accent bar -->
-  <rect x="80" y="80" width="4" height="200" fill="url(#accentGradient)" rx="2"/>
+    <!-- outer dashed hexagon -->
+    <polygon points="1175,181 1100,51 950,51 875,181 950,311 1100,311" fill="none" stroke="#4A9EFF" stroke-opacity="0.35" stroke-width="1.4" stroke-dasharray="5 7"/>
 
-  <!-- Main text content -->
-  <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
-    <!-- Name -->
-    <text x="120" y="155" font-size="44" font-weight="700" fill="#FFFFFF" letter-spacing="-0.5px">
-      Oussama Zligui
-    </text>
+    <!-- faint network edges -->
+    <g stroke="#4A9EFF" stroke-width="1.2" fill="none">
+      <path d="M760 96 L866 150" stroke-opacity="0.45"/>
+      <path d="M760 96 L780 196" stroke-opacity="0.22"/>
+      <path d="M780 196 L866 150" stroke-opacity="0.32"/>
+      <path d="M780 196 L818 286" stroke-opacity="0.26"/>
+      <path d="M818 286 L858 236" stroke-opacity="0.38"/>
+      <path d="M858 236 L866 150" stroke-opacity="0.38"/>
+      <path d="M866 150 L918 150" stroke-opacity="0.45"/>
+      <path d="M818 286 L918 215" stroke-opacity="0.32"/>
+      <path d="M1168 66 L1132 112" stroke-opacity="0.45"/>
+      <path d="M1168 66 L1218 150" stroke-opacity="0.42"/>
+      <path d="M1218 150 L1132 164" stroke-opacity="0.45"/>
+      <path d="M1218 150 L1196 278" stroke-opacity="0.36"/>
+      <path d="M1196 278 L1132 216" stroke-opacity="0.45"/>
+      <path d="M1250 62 L1218 150" stroke-opacity="0.30"/>
+      <path d="M1250 62 L1168 66" stroke-opacity="0.35"/>
+      <path d="M780 196 L760 96" stroke-opacity="0.18"/>
+    </g>
 
-    <!-- Professional headline -->
-    <text x="120" y="210" font-size="20" font-weight="400" fill="#B0C4DE" letter-spacing="0.5px">
-      IT Infrastructure  •  Networking  •  Cybersecurity
-    </text>
+    <!-- circuit traces with terminals -->
+    <g fill="none" stroke="#22D3EE" stroke-width="1.4" stroke-opacity="0.65" stroke-linejoin="round">
+      <path d="M1132 124 H1160 L1180 104 H1196"/>
+      <path d="M1132 232 H1154 L1174 252 H1192"/>
+      <path d="M918 112 H895 L878 95 H850"/>
+      <path d="M918 150 H898 L880 168 H852"/>
+      <path d="M1025 56 V34"/>
+      <path d="M1175 181 H1210"/>
+      <path d="M875 181 H840"/>
+    </g>
+    <g fill="#07152B" stroke="#22D3EE" stroke-width="1.6">
+      <circle cx="1196" cy="104" r="3.4"/>
+      <circle cx="1192" cy="252" r="3.4"/>
+      <circle cx="850" cy="95" r="3.4"/>
+      <circle cx="852" cy="168" r="3.4"/>
+      <circle cx="1025" cy="34" r="3"/>
+      <circle cx="1210" cy="181" r="3"/>
+      <circle cx="840" cy="181" r="3"/>
+    </g>
 
-    <!-- Subtitle line -->
-    <text x="120" y="255" font-size="15" font-weight="300" fill="#78909C" letter-spacing="1px">
-      Ingénierie Informatique & Réseaux — Cybersécurité & Infrastructures
-    </text>
-  </g>
+    <!-- shield -->
+    <path d="M1025 56 L1132 95 V180 C1132 247 1085 288 1025 306 C965 288 918 247 918 180 V95 Z" fill="url(#shieldFill)" stroke="#4A9EFF" stroke-width="3.4" stroke-linejoin="round" filter="url(#softGlow)"/>
+    <path d="M1025 72 L1118 105 V180 C1118 236 1078 271 1025 289 C972 271 932 236 932 180 V105 Z" fill="none" stroke="#22D3EE" stroke-opacity="0.45" stroke-width="1.4" stroke-linejoin="round"/>
+    <text x="1025" y="212" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="74" font-weight="800" letter-spacing="2" fill="#FFFFFF">OZ</text>
+    <g fill="none" stroke="#4A9EFF" stroke-width="1.4" stroke-opacity="0.6">
+      <path d="M982 242 H1008 L1020 254 H1068"/>
+      <path d="M982 262 H1004 L1018 248"/>
+    </g>
+    <g fill="#4A9EFF">
+      <circle cx="982" cy="242" r="2.4"/>
+      <circle cx="1068" cy="254" r="2.4"/>
+      <circle cx="982" cy="262" r="2.4"/>
+    </g>
 
-  <!-- Right side tech stack -->
-  <g transform="translate(980, 80)">
-    <g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12" fill="#78909C">
-      <text x="0" y="0" font-weight="600" fill="#4A9EFF" letter-spacing="0.5px" text-transform="uppercase">Tech Stack</text>
-      <text x="0" y="26">pfSense • Wazuh • Suricata</text>
-      <text x="0" y="48">Linux • Windows Server • AD</text>
-      <text x="0" y="70">VLAN • OSPF • BGP • STP</text>
-      <text x="0" y="92">Python • C++ • Bash • Docker</text>
-      <text x="0" y="114">VMware • Proxmox • GNS3</text>
+    <!-- nodes -->
+    <g filter="url(#nodeGlow)">
+      <g fill="#4A9EFF" fill-opacity="0.22">
+        <circle cx="760" cy="96" r="11"/>
+        <circle cx="866" cy="150" r="10"/>
+        <circle cx="818" cy="286" r="9"/>
+        <circle cx="1168" cy="66" r="10"/>
+        <circle cx="1218" cy="150" r="11"/>
+        <circle cx="1196" cy="278" r="9"/>
+      </g>
+      <g fill="#4A9EFF">
+        <circle cx="760" cy="96" r="5"/>
+        <circle cx="866" cy="150" r="4.6"/>
+        <circle cx="818" cy="286" r="4"/>
+        <circle cx="1168" cy="66" r="4.4"/>
+        <circle cx="1218" cy="150" r="5"/>
+        <circle cx="1196" cy="278" r="4"/>
+        <circle cx="858" cy="236" r="3.4"/>
+        <circle cx="1250" cy="62" r="3"/>
+        <circle cx="780" cy="196" r="3"/>
+      </g>
+      <g fill="#E8F3FF">
+        <circle cx="760" cy="96" r="2"/>
+        <circle cx="866" cy="150" r="1.8"/>
+        <circle cx="1218" cy="150" r="2"/>
+        <circle cx="1168" cy="66" r="1.7"/>
+        <circle cx="818" cy="286" r="1.6"/>
+        <circle cx="1196" cy="278" r="1.6"/>
+      </g>
+    </g>
+
+    <!-- floating particles -->
+    <g fill="#7CC0FF" fill-opacity="0.55">
+      <circle cx="726" cy="128" r="1.6"/>
+      <circle cx="826" cy="106" r="1.4"/>
+      <circle cx="896" cy="64" r="1.8"/>
+      <circle cx="1226" cy="98" r="1.5"/>
+      <circle cx="1244" cy="238" r="1.6"/>
+      <circle cx="1140" cy="330" r="1.4"/>
+      <circle cx="836" cy="326" r="1.5"/>
+      <circle cx="760" cy="330" r="1.3"/>
     </g>
   </g>
 
-  <!-- Bottom accent line -->
-  <line x1="80" y1="310" x2="1200" y2="310" stroke="url(#accentGradient)" stroke-width="1.5" opacity="0.4"/>
+  <!-- left text block -->
+  <g font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif">
+    <rect x="64" y="96" width="4" height="18" rx="2" fill="url(#accent)"/>
+    <text x="80" y="111" font-family="Consolas, 'SF Mono', 'Courier New', monospace" font-size="13" font-weight="600" letter-spacing="3" fill="#7FBFFF">MARRAKECH · MOROCCO</text>
 
-  <!-- Corner accents -->
-  <g stroke="url(#accentGradient)" stroke-width="1.5" fill="none" opacity="0.5">
-    <path d="M 80 80 L 80 115 M 80 80 L 115 80"/>
-    <path d="M 80 280 L 80 245 M 80 280 L 115 280"/>
-    <path d="M 1200 80 L 1200 115 M 1200 80 L 1165 80"/>
-    <path d="M 1200 280 L 1200 245 M 1200 280 L 1165 280"/>
+    <text x="64" y="184" font-size="64" font-weight="800" letter-spacing="1.2" fill="#FFFFFF">OUSSAMA <tspan fill="url(#nameAccent)">ZLIGUI</tspan></text>
+
+    <rect x="64" y="202" width="96" height="4" rx="2" fill="url(#accent)"/>
+    <rect x="168" y="203" width="330" height="2" fill="url(#ruleFade)"/>
+
+    <text x="64" y="244" font-size="20" font-weight="500" letter-spacing="0.4" fill="#C7D9F2">IT Infrastructure <tspan fill="#4A9EFF">•</tspan> Networking <tspan fill="#4A9EFF">•</tspan> Cybersecurity</text>
+
+    <text x="64" y="320" font-family="Consolas, 'SF Mono', 'Courier New', monospace" font-size="13" letter-spacing="1.6" fill="#7FA6D9">// github.com/zligui</text>
   </g>
 </svg>

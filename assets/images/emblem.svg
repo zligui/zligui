@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="OZ emblem - Cyber Blueprint">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#061329"/>
+      <stop offset="0.55" stop-color="#0D2650"/>
+      <stop offset="1" stop-color="#1A4A9E"/>
+    </linearGradient>
+    <radialGradient id="glowHub" cx="0.5" cy="0.46" r="0.52">
+      <stop offset="0" stop-color="#4A9EFF" stop-opacity="0.45"/>
+      <stop offset="0.6" stop-color="#22D3EE" stop-opacity="0.10"/>
+      <stop offset="1" stop-color="#22D3EE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="shieldFill" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2C6FD6" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#07152B" stop-opacity="0.4"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#4A9EFF"/>
+      <stop offset="1" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="gridSm" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#4A9EFF" stroke-opacity="0.07" stroke-width="1"/>
+    </pattern>
+    <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <rect width="512" height="512" fill="url(#gridSm)"/>
+  <circle cx="256" cy="240" r="230" fill="url(#glowHub)"/>
+
+  <!-- rings -->
+  <circle cx="256" cy="256" r="238" fill="none" stroke="#4A9EFF" stroke-opacity="0.35" stroke-width="2"/>
+  <circle cx="256" cy="256" r="224" fill="none" stroke="#4A9EFF" stroke-opacity="0.22" stroke-width="1.5" stroke-dasharray="4 8"/>
+
+  <!-- dashed hexagon -->
+  <polygon points="256,58 419,152 419,360 256,454 93,360 93,152" fill="none" stroke="#4A9EFF" stroke-opacity="0.35" stroke-width="1.6" stroke-dasharray="6 8"/>
+
+  <!-- circuit branches -->
+  <g fill="none" stroke="#22D3EE" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <path d="M192 196 H150 L126 172 H104"/>
+    <path d="M320 196 H362 L386 172 H408"/>
+    <path d="M192 318 H156 L136 338 H112"/>
+    <path d="M320 318 H356 L376 338 H400"/>
+  </g>
+  <g fill="#061329" stroke="#22D3EE" stroke-width="2">
+    <circle cx="104" cy="172" r="4"/>
+    <circle cx="408" cy="172" r="4"/>
+    <circle cx="112" cy="338" r="4"/>
+    <circle cx="400" cy="338" r="4"/>
+  </g>
+
+  <!-- shield -->
+  <path d="M256 84 L384 131 V248 C384 328 322 374 256 404 C190 374 128 328 128 248 V131 Z" fill="url(#shieldFill)" stroke="#4A9EFF" stroke-width="5" stroke-linejoin="round" filter="url(#softGlow)"/>
+  <path d="M256 104 L366 145 V248 C366 315 314 355 256 382 C198 355 146 315 146 248 V145 Z" fill="none" stroke="#22D3EE" stroke-opacity="0.5" stroke-width="2" stroke-linejoin="round"/>
+
+  <!-- monogram -->
+  <text x="256" y="290" text-anchor="middle" font-family="'Segoe UI', 'Inter', 'Helvetica Neue', Arial, sans-serif" font-size="118" font-weight="800" letter-spacing="3" fill="#FFFFFF">OZ</text>
+
+  <!-- small network motif -->
+  <g fill="none" stroke="#4A9EFF" stroke-width="2" stroke-opacity="0.7" stroke-linejoin="round">
+    <path d="M188 330 H220 L236 344 H312"/>
+    <path d="M188 350 H214 L230 334"/>
+    <path d="M276 344 L292 330 H324"/>
+  </g>
+  <g fill="#4A9EFF">
+    <circle cx="188" cy="330" r="3.4"/>
+    <circle cx="188" cy="350" r="3.4"/>
+    <circle cx="324" cy="330" r="3.4"/>
+    <circle cx="312" cy="344" r="3.4"/>
+  </g>
+
+  <!-- accents -->
+  <g fill="#7CC0FF" fill-opacity="0.7">
+    <circle cx="428" cy="96" r="2.4"/>
+    <circle cx="84" cy="110" r="2"/>
+    <circle cx="444" cy="410" r="2"/>
+    <circle cx="70" cy="404" r="2.6"/>
+  </g>
+  <rect x="246" y="28" width="20" height="4" rx="2" fill="url(#accent)"/>
+  <rect x="246" y="480" width="20" height="4" rx="2" fill="url(#accent)"/>
+</svg>
